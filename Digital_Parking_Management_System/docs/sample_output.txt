@@ -1,0 +1,1625 @@
+SAMPLE TERMINAL OUTPUT - Digital Parking Lot Management System
+Recorded from a real run with scripted input on 2026-12-05.
+Recorded on Linux with a test-only SQLite JDBC driver, not the Xerial driver or Windows CMD.
+The run has two parts. Between them, three entry times were moved back in the database
+(135, 50 and 95 minutes) so that parking fees would be visible.
+
+######## PART 1 ########
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Slot code (e.g. C01): C01
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+[OK] Slot C01 added with slot ID 1.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Slot code (e.g. C01): C02
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+[OK] Slot C02 added with slot ID 2.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Slot code (e.g. C01): B01
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 2
+[OK] Slot B01 added with slot ID 3.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Slot code (e.g. C01): V01
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 3
+[OK] Slot V01 added with slot ID 4.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Slot code (e.g. C01): X01
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+[OK] Slot X01 added with slot ID 5.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Slot code (e.g. C01): C01
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+[ERROR] Slot C01 already exists.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++---------+------+------+-----------+---------+
+| Slot ID | Code | Type | Status    | Vehicle |
++---------+------+------+-----------+---------+
+| 3       | B01  | BIKE | AVAILABLE | -       |
+| 1       | C01  | CAR  | AVAILABLE | -       |
+| 2       | C02  | CAR  | AVAILABLE | -       |
+| 5       | X01  | CAR  | AVAILABLE | -       |
+| 4       | V01  | VAN  | AVAILABLE | -       |
++---------+------+------+-----------+---------+
+5 record(s).
+Available: 5 | Occupied: 0 | Reserved: 0 | Out of service: 0
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
+(Type :q at any prompt to cancel.)
++---------+------+------+-----------+---------+
+| Slot ID | Code | Type | Status    | Vehicle |
++---------+------+------+-----------+---------+
+| 3       | B01  | BIKE | AVAILABLE | -       |
+| 1       | C01  | CAR  | AVAILABLE | -       |
+| 2       | C02  | CAR  | AVAILABLE | -       |
+| 5       | X01  | CAR  | AVAILABLE | -       |
+| 4       | V01  | VAN  | AVAILABLE | -       |
++---------+------+------+-----------+---------+
+5 record(s).
+Available: 5 | Occupied: 0 | Reserved: 0 | Out of service: 0
+Slot ID: 5
+Press Enter to keep the value shown in [brackets].
+Slot code [X01]: C03
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3) [1]: 1
+In service? y/n [y]: y
+[OK] Slot updated.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
+(Type :q at any prompt to cancel.)
++---------+------+------+-----------+---------+
+| Slot ID | Code | Type | Status    | Vehicle |
++---------+------+------+-----------+---------+
+| 3       | B01  | BIKE | AVAILABLE | -       |
+| 1       | C01  | CAR  | AVAILABLE | -       |
+| 2       | C02  | CAR  | AVAILABLE | -       |
+| 5       | C03  | CAR  | AVAILABLE | -       |
+| 4       | V01  | VAN  | AVAILABLE | -       |
++---------+------+------+-----------+---------+
+5 record(s).
+Available: 5 | Occupied: 0 | Reserved: 0 | Out of service: 0
+Slot ID: 5
+Delete slot C03? (y/n): y
+[OK] Slot deleted.
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 2
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Register Vehicle
+  2. Search by Registration Number
+  3. Display Registered Vehicles
+  4. Vehicle Parking History
+  5. Update Vehicle Details
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+Owner name (Enter to skip): Asha Rao
+Owner phone (Enter to skip): 9876543210
+[OK] Vehicle MH12AB1234 registered.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Register Vehicle
+  2. Search by Registration Number
+  3. Display Registered Vehicles
+  4. Vehicle Parking History
+  5. Update Vehicle Details
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+Owner name (Enter to skip): 
+Owner phone (Enter to skip): 
+[ERROR] Vehicle MH12AB1234 is already registered.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Register Vehicle
+  2. Search by Registration Number
+  3. Display Registered Vehicles
+  4. Vehicle Parking History
+  5. Update Vehicle Details
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
+(Type :q at any prompt to cancel.)
+Registration number (full or part): ab12
++------------+------+----------+------------+---------------------+-----------+
+| Reg. No    | Type | Owner    | Phone      | Registered At       | Parked In |
++------------+------+----------+------------+---------------------+-----------+
+| MH12AB1234 | CAR  | Asha Rao | 9876543210 | 2026-12-05 15:34:49 | -         |
++------------+------+----------+------------+---------------------+-----------+
+1 record(s).
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Register Vehicle
+  2. Search by Registration Number
+  3. Display Registered Vehicles
+  4. Vehicle Parking History
+  5. Update Vehicle Details
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 5
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+Press Enter to keep the value shown in [brackets].
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3) [1]: 
+Owner name [Asha Rao]: 
+Owner phone [9876543210]: 
+[OK] Vehicle updated.
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Register Vehicle
+  2. Search by Registration Number
+  3. Display Registered Vehicles
+  4. Vehicle Parking History
+  5. Update Vehicle Details
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                             VEHICLE ENTRY
+========================================================================
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+[INFO] Registered CAR found.
+[OK] Vehicle parked.
+
+========================================================================
+                             PARKING TICKET
+========================================================================
+  Ticket ID         : TKT-20261205-00001
+  Registration No   : MH12AB1234
+  Vehicle type      : CAR
+  Slot              : C01
+  Entry time        : 2026-12-05 15:34:49
+  Rate per hour     : Rs. 40.00
+  Free period       : 10 minutes
+------------------------------------------------------------------------
+  Please keep this ticket until you leave.
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                             VEHICLE ENTRY
+========================================================================
+(Type :q at any prompt to cancel.)
+Registration number: MH14CD5678
+[INFO] New vehicle. It will be registered with this entry.
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 2
+[OK] Vehicle parked.
+
+========================================================================
+                             PARKING TICKET
+========================================================================
+  Ticket ID         : TKT-20261205-00002
+  Registration No   : MH14CD5678
+  Vehicle type      : BIKE
+  Slot              : B01
+  Entry time        : 2026-12-05 15:34:49
+  Rate per hour     : Rs. 20.00
+  Free period       : 10 minutes
+------------------------------------------------------------------------
+  Please keep this ticket until you leave.
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                             VEHICLE ENTRY
+========================================================================
+(Type :q at any prompt to cancel.)
+Registration number: MH14VN2222
+[INFO] New vehicle. It will be registered with this entry.
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 3
+[OK] Vehicle parked.
+
+========================================================================
+                             PARKING TICKET
+========================================================================
+  Ticket ID         : TKT-20261205-00003
+  Registration No   : MH14VN2222
+  Vehicle type      : VAN
+  Slot              : V01
+  Entry time        : 2026-12-05 15:34:49
+  Rate per hour     : Rs. 60.00
+  Free period       : 10 minutes
+------------------------------------------------------------------------
+  Please keep this ticket until you leave.
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                             VEHICLE ENTRY
+========================================================================
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+[INFO] Registered CAR found.
+[ERROR] MH12AB1234 is already parked in slot C01 (ticket TKT-20261205-00001).
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                             VEHICLE ENTRY
+========================================================================
+(Type :q at any prompt to cancel.)
+Registration number: MH14BK9999
+[INFO] New vehicle. It will be registered with this entry.
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 2
+[ERROR] Parking full: no BIKE slot is available.
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 1
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 5
++---------+------+------+-----------+---------+
+| Slot ID | Code | Type | Status    | Vehicle |
++---------+------+------+-----------+---------+
+| 2       | C02  | CAR  | AVAILABLE | -       |
++---------+------+------+-----------+---------+
+1 record(s).
+Available: 1 | Occupied: 3 | Reserved: 0 | Out of service: 0
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 6
++---------+------+------+----------+------------+
+| Slot ID | Code | Type | Status   | Vehicle    |
++---------+------+------+----------+------------+
+| 3       | B01  | BIKE | OCCUPIED | MH14CD5678 |
+| 1       | C01  | CAR  | OCCUPIED | MH12AB1234 |
+| 4       | V01  | VAN  | OCCUPIED | MH14VN2222 |
++---------+------+------+----------+------------+
+3 record(s).
+Available: 1 | Occupied: 3 | Reserved: 0 | Out of service: 0
+
+========================================================================
+                        PARKING SLOT MANAGEMENT
+========================================================================
+  1. Add Parking Slot
+  2. Display All Slots
+  3. Update Slot
+  4. Delete Slot
+  5. Display Available Slots
+  6. Display Occupied Slots
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 6
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
+(Type :q at any prompt to cancel.)
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+Start (yyyy-mm-dd HH:mm): 2026-12-05 20:34
+End (yyyy-mm-dd HH:mm): 2026-12-05 22:34
+Slots free for the whole period:
++---------+------+------+
+| Slot ID | Code | Type |
++---------+------+------+
+| 1       | C01  | CAR  |
+| 2       | C02  | CAR  |
++---------+------+------+
+2 record(s).
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+Start (yyyy-mm-dd HH:mm): 2026-12-05 20:34
+End (yyyy-mm-dd HH:mm): 2026-12-05 22:34
+Slots free for the whole period:
++---------+------+------+
+| Slot ID | Code | Type |
++---------+------+------+
+| 1       | C01  | CAR  |
+| 2       | C02  | CAR  |
++---------+------+------+
+2 record(s).
+Slot ID to reserve: 1
+[OK] Reservation #1 confirmed: slot C01 for MH12AB1234.
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++----+------+------------+---------------------+---------------------+--------+
+| ID | Slot | Reg. No    | Start               | End                 | Status |
++----+------+------------+---------------------+---------------------+--------+
+| 1  | C01  | MH12AB1234 | 2026-12-05 20:34:00 | 2026-12-05 22:34:00 | BOOKED |
++----+------+------------+---------------------+---------------------+--------+
+1 record(s).
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
+(Type :q at any prompt to cancel.)
++----+------+------------+---------------------+---------------------+--------+
+| ID | Slot | Reg. No    | Start               | End                 | Status |
++----+------+------------+---------------------+---------------------+--------+
+| 1  | C01  | MH12AB1234 | 2026-12-05 20:34:00 | 2026-12-05 22:34:00 | BOOKED |
++----+------+------------+---------------------+---------------------+--------+
+1 record(s).
+Reservation ID to cancel: 99
+Cancel reservation #99? (y/n): y
+[ERROR] No reservation found with ID 99.
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 0
+Thank you. Goodbye!
+
+######## PART 2 (entry times back-dated) ########
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 4
+
+========================================================================
+                              VEHICLE EXIT
+========================================================================
+(Type :q at any prompt to cancel.)
+Ticket ID or registration number: TKT-00000000-99999
+[ERROR] Invalid ticket ID: TKT-00000000-99999
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 4
+
+========================================================================
+                              VEHICLE EXIT
+========================================================================
+(Type :q at any prompt to cancel.)
+Ticket ID or registration number: MH12AB1234
+Has the driver LOST the ticket? (y/n): n
+
+========================================================================
+                              PARKING BILL
+========================================================================
+  Ticket ID         : TKT-20261205-00001
+  Registration No   : MH12AB1234 (CAR)
+  Slot              : C01
+  Entry time        : 2026-12-05 13:19:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 2h 15m
+  Rate per hour     : Rs. 40.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 120.00
+  Extra charges     : Rs. 0.00
+  AMOUNT PAYABLE    : Rs. 120.00
+------------------------------------------------------------------------
+Collect payment and check out? (y/n): y
+  1. Cash   2. UPI   3. Card
+Payment method (1-3): 1
+[OK] Checkout complete. Slot C01 has been released.
+
+========================================================================
+                            PARKING RECEIPT
+========================================================================
+  Ticket ID         : TKT-20261205-00001
+  Registration No   : MH12AB1234 (CAR)
+  Slot              : C01
+  Entry time        : 2026-12-05 13:19:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 2h 15m
+  Rate per hour     : Rs. 40.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 120.00
+  Extra charges     : Rs. 0.00
+  AMOUNT PAYABLE    : Rs. 120.00
+  Payment           : CASH - PAID
+------------------------------------------------------------------------
+  Thank you. Drive safely!
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 4
+
+========================================================================
+                              VEHICLE EXIT
+========================================================================
+(Type :q at any prompt to cancel.)
+Ticket ID or registration number: TKT-20261205-00002
+
+========================================================================
+                              PARKING BILL
+========================================================================
+  Ticket ID         : TKT-20261205-00002
+  Registration No   : MH14CD5678 (BIKE)
+  Slot              : B01
+  Entry time        : 2026-12-05 14:44:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 0h 50m
+  Rate per hour     : Rs. 20.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 20.00
+  Extra charges     : Rs. 0.00
+  AMOUNT PAYABLE    : Rs. 20.00
+------------------------------------------------------------------------
+Collect payment and check out? (y/n): y
+  1. Cash   2. UPI   3. Card
+Payment method (1-3): 2
+Transaction reference: UPI7788990011
+[OK] Checkout complete. Slot B01 has been released.
+
+========================================================================
+                            PARKING RECEIPT
+========================================================================
+  Ticket ID         : TKT-20261205-00002
+  Registration No   : MH14CD5678 (BIKE)
+  Slot              : B01
+  Entry time        : 2026-12-05 14:44:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 0h 50m
+  Rate per hour     : Rs. 20.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 20.00
+  Extra charges     : Rs. 0.00
+  AMOUNT PAYABLE    : Rs. 20.00
+  Payment           : UPI UPI7788990011 - PAID
+------------------------------------------------------------------------
+  Thank you. Drive safely!
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 4
+
+========================================================================
+                              VEHICLE EXIT
+========================================================================
+(Type :q at any prompt to cancel.)
+Ticket ID or registration number: MH14VN2222
+Has the driver LOST the ticket? (y/n): y
+
+========================================================================
+                              PARKING BILL
+========================================================================
+  Ticket ID         : TKT-20261205-00003
+  Registration No   : MH14VN2222 (VAN)
+  Slot              : V01
+  Entry time        : 2026-12-05 13:59:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 1h 35m
+  Rate per hour     : Rs. 60.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 120.00
+  Extra charges     : Rs. 300.00
+  AMOUNT PAYABLE    : Rs. 420.00
+------------------------------------------------------------------------
+Collect payment and check out? (y/n): y
+  1. Cash   2. UPI   3. Card
+Payment method (1-3): 3
+Transaction reference: CARD5566
+[OK] Checkout complete. Slot V01 has been released.
+
+========================================================================
+                            PARKING RECEIPT
+========================================================================
+  Ticket ID         : TKT-20261205-00003
+  Registration No   : MH14VN2222 (VAN)
+  Slot              : V01
+  Entry time        : 2026-12-05 13:59:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 1h 35m
+  Rate per hour     : Rs. 60.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 120.00
+  Extra charges     : Rs. 300.00
+  AMOUNT PAYABLE    : Rs. 420.00
+  Payment           : CARD CARD5566 - PAID
+------------------------------------------------------------------------
+  Thank you. Drive safely!
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                             VEHICLE ENTRY
+========================================================================
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+[INFO] Registered CAR found.
+[OK] Vehicle parked.
+
+========================================================================
+                             PARKING TICKET
+========================================================================
+  Ticket ID         : TKT-20261205-00004
+  Registration No   : MH12AB1234
+  Vehicle type      : CAR
+  Slot              : C02
+  Entry time        : 2026-12-05 15:34:49
+  Rate per hour     : Rs. 40.00
+  Free period       : 10 minutes
+------------------------------------------------------------------------
+  Please keep this ticket until you leave.
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 3
+
+========================================================================
+                             VEHICLE ENTRY
+========================================================================
+(Type :q at any prompt to cancel.)
+Registration number: MH14VN2222
+[INFO] Registered VAN found.
+[OK] Vehicle parked.
+
+========================================================================
+                             PARKING TICKET
+========================================================================
+  Ticket ID         : TKT-20261205-00005
+  Registration No   : MH14VN2222
+  Vehicle type      : VAN
+  Slot              : V01
+  Entry time        : 2026-12-05 15:34:49
+  Rate per hour     : Rs. 60.00
+  Free period       : 10 minutes
+------------------------------------------------------------------------
+  Please keep this ticket until you leave.
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 4
+
+========================================================================
+                              VEHICLE EXIT
+========================================================================
+(Type :q at any prompt to cancel.)
+Ticket ID or registration number: MH12AB1234
+Has the driver LOST the ticket? (y/n): n
+
+========================================================================
+                              PARKING BILL
+========================================================================
+  Ticket ID         : TKT-20261205-00004
+  Registration No   : MH12AB1234 (CAR)
+  Slot              : C02
+  Entry time        : 2026-12-05 15:34:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 0h 0m
+  Rate per hour     : Rs. 40.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 0.00
+  Extra charges     : Rs. 0.00
+  AMOUNT PAYABLE    : Rs. 0.00
+------------------------------------------------------------------------
+Collect payment and check out? (y/n): n
+[INFO] Exit not recorded. The vehicle is still parked.
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 5
+
+========================================================================
+                       PARKING FEES AND PAYMENTS
+========================================================================
+  1. View Parking Rates
+  2. Configure Rates
+  3. Estimate a Parking Fee
+  4. Payment History
+  5. Reprint Receipt
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
++------+-----------+-------------+------------+-------------+
+| Type | Per Hour  | Free Period | Per Night  | Lost Ticket |
++------+-----------+-------------+------------+-------------+
+| BIKE | Rs. 20.00 | 10 min      | Rs. 50.00  | Rs. 100.00  |
+| CAR  | Rs. 40.00 | 10 min      | Rs. 100.00 | Rs. 200.00  |
+| VAN  | Rs. 60.00 | 10 min      | Rs. 150.00 | Rs. 300.00  |
++------+-----------+-------------+------------+-------------+
+3 record(s).
+
+========================================================================
+                       PARKING FEES AND PAYMENTS
+========================================================================
+  1. View Parking Rates
+  2. Configure Rates
+  3. Estimate a Parking Fee
+  4. Payment History
+  5. Reprint Receipt
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
+(Type :q at any prompt to cancel.)
++------+-----------+-------------+------------+-------------+
+| Type | Per Hour  | Free Period | Per Night  | Lost Ticket |
++------+-----------+-------------+------------+-------------+
+| BIKE | Rs. 20.00 | 10 min      | Rs. 50.00  | Rs. 100.00  |
+| CAR  | Rs. 40.00 | 10 min      | Rs. 100.00 | Rs. 200.00  |
+| VAN  | Rs. 60.00 | 10 min      | Rs. 150.00 | Rs. 300.00  |
++------+-----------+-------------+------------+-------------+
+3 record(s).
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+Press Enter to keep the value shown in [brackets].
+Rate per hour (Rs.) [40.00]: 50
+Free period in minutes (0-120) [10]: 
+Extra charge per night (Rs.) [100.00]: 
+Lost ticket charge (Rs.) [200.00]: 
+[OK] Rates saved. Vehicles already parked keep the rates from their entry.
+
+========================================================================
+                       PARKING FEES AND PAYMENTS
+========================================================================
+  1. View Parking Rates
+  2. Configure Rates
+  3. Estimate a Parking Fee
+  4. Payment History
+  5. Reprint Receipt
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
+(Type :q at any prompt to cancel.)
+  1. CAR   2. BIKE   3. VAN
+Vehicle type (1-3): 1
+Parking time in minutes: 150
+  Duration          : 2h 30m
+  Estimated amount  : Rs. 150.00
+  Estimate assumes entry at 00:00, so nights are counted from midnight.
+
+========================================================================
+                       PARKING FEES AND PAYMENTS
+========================================================================
+  1. View Parking Rates
+  2. Configure Rates
+  3. Estimate a Parking Fee
+  4. Payment History
+  5. Reprint Receipt
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
++----+--------------------+------------+------------+--------+---------------+---------------------+
+| ID | Ticket ID          | Reg. No    | Amount     | Method | Reference     | Paid At             |
++----+--------------------+------------+------------+--------+---------------+---------------------+
+| 1  | TKT-20261205-00001 | MH12AB1234 | Rs. 120.00 | CASH   | -             | 2026-12-05 15:34:49 |
+| 2  | TKT-20261205-00002 | MH14CD5678 | Rs. 20.00  | UPI    | UPI7788990011 | 2026-12-05 15:34:49 |
+| 3  | TKT-20261205-00003 | MH14VN2222 | Rs. 420.00 | CARD   | CARD5566      | 2026-12-05 15:34:49 |
++----+--------------------+------------+------------+--------+---------------+---------------------+
+3 record(s).
+
+========================================================================
+                       PARKING FEES AND PAYMENTS
+========================================================================
+  1. View Parking Rates
+  2. Configure Rates
+  3. Estimate a Parking Fee
+  4. Payment History
+  5. Reprint Receipt
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 5
+(Type :q at any prompt to cancel.)
+Ticket ID: TKT-20261205-00002
+
+========================================================================
+                            PARKING RECEIPT
+========================================================================
+  Ticket ID         : TKT-20261205-00002
+  Registration No   : MH14CD5678 (BIKE)
+  Slot              : B01
+  Entry time        : 2026-12-05 14:44:49
+  Exit time         : 2026-12-05 15:34:49
+  Duration          : 0h 50m
+  Rate per hour     : Rs. 20.00
+------------------------------------------------------------------------
+  Parking fee       : Rs. 20.00
+  Extra charges     : Rs. 0.00
+  AMOUNT PAYABLE    : Rs. 20.00
+  Payment           : UPI UPI7788990011 - PAID
+------------------------------------------------------------------------
+  Thank you. Drive safely!
+
+========================================================================
+                       PARKING FEES AND PAYMENTS
+========================================================================
+  1. View Parking Rates
+  2. Configure Rates
+  3. Estimate a Parking Fee
+  4. Payment History
+  5. Reprint Receipt
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 6
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+Start (yyyy-mm-dd HH:mm): 2026-12-06 21:34
+End (yyyy-mm-dd HH:mm): 2026-12-06 23:34
+Slots free for the whole period:
++---------+------+------+
+| Slot ID | Code | Type |
++---------+------+------+
+| 1       | C01  | CAR  |
+| 2       | C02  | CAR  |
++---------+------+------+
+2 record(s).
+Slot ID to reserve: 2
+[OK] Reservation #2 confirmed: slot C02 for MH12AB1234.
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
+(Type :q at any prompt to cancel.)
++----+------+------------+---------------------+---------------------+--------+
+| ID | Slot | Reg. No    | Start               | End                 | Status |
++----+------+------------+---------------------+---------------------+--------+
+| 1  | C01  | MH12AB1234 | 2026-12-05 20:34:00 | 2026-12-05 22:34:00 | BOOKED |
+| 2  | C02  | MH12AB1234 | 2026-12-06 21:34:00 | 2026-12-06 23:34:00 | BOOKED |
++----+------+------------+---------------------+---------------------+--------+
+2 record(s).
+Reservation ID to cancel: 1
+Cancel reservation #1? (y/n): y
+[OK] Reservation #1 cancelled.
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++----+------+------------+---------------------+---------------------+-----------+
+| ID | Slot | Reg. No    | Start               | End                 | Status    |
++----+------+------------+---------------------+---------------------+-----------+
+| 1  | C01  | MH12AB1234 | 2026-12-05 20:34:00 | 2026-12-05 22:34:00 | CANCELLED |
+| 2  | C02  | MH12AB1234 | 2026-12-06 21:34:00 | 2026-12-06 23:34:00 | BOOKED    |
++----+------+------------+---------------------+---------------------+-----------+
+2 record(s).
+
+========================================================================
+                          PARKING RESERVATIONS
+========================================================================
+  1. Reserve a Slot
+  2. View Reservations
+  3. Check Slot Availability
+  4. Cancel Reservation
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 7
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 1
+(Type :q at any prompt to cancel.)
+Date (yyyy-mm-dd) [2026-12-05]: 
+Vehicles that entered or left on 2026-12-05:
++--------------------+------------+------+---------------------+---------------------+----------+------------+--------+
+| Ticket ID          | Reg. No    | Slot | Entry               | Exit                | Duration | Fee        | Status |
++--------------------+------------+------+---------------------+---------------------+----------+------------+--------+
+| TKT-20261205-00001 | MH12AB1234 | C01  | 2026-12-05 13:19:49 | 2026-12-05 15:34:49 | 2h 15m   | Rs. 120.00 | EXITED |
+| TKT-20261205-00002 | MH14CD5678 | B01  | 2026-12-05 14:44:49 | 2026-12-05 15:34:49 | 0h 50m   | Rs. 20.00  | EXITED |
+| TKT-20261205-00003 | MH14VN2222 | V01  | 2026-12-05 13:59:49 | 2026-12-05 15:34:49 | 1h 35m   | Rs. 420.00 | EXITED |
+| TKT-20261205-00004 | MH12AB1234 | C02  | 2026-12-05 15:34:49 | -                   | -        | -          | PARKED |
+| TKT-20261205-00005 | MH14VN2222 | V01  | 2026-12-05 15:34:49 | -                   | -        | -          | PARKED |
++--------------------+------------+------+---------------------+---------------------+----------+------------+--------+
+5 record(s).
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 2
++--------------------+------------+------+---------------------+------+----------+-----+--------+
+| Ticket ID          | Reg. No    | Slot | Entry               | Exit | Duration | Fee | Status |
++--------------------+------------+------+---------------------+------+----------+-----+--------+
+| TKT-20261205-00004 | MH12AB1234 | C02  | 2026-12-05 15:34:49 | -    | -        | -   | PARKED |
+| TKT-20261205-00005 | MH14VN2222 | V01  | 2026-12-05 15:34:49 | -    | -        | -   | PARKED |
++--------------------+------------+------+---------------------+------+----------+-----+--------+
+2 record(s).
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
++---------+------+------+-----------+---------+
+| Slot ID | Code | Type | Status    | Vehicle |
++---------+------+------+-----------+---------+
+| 3       | B01  | BIKE | AVAILABLE | -       |
+| 1       | C01  | CAR  | AVAILABLE | -       |
++---------+------+------+-----------+---------+
+2 record(s).
+Available: 2 | Occupied: 2 | Reserved: 0 | Out of service: 0
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 4
++---------+------+------+----------+------------+
+| Slot ID | Code | Type | Status   | Vehicle    |
++---------+------+------+----------+------------+
+| 2       | C02  | CAR  | OCCUPIED | MH12AB1234 |
+| 4       | V01  | VAN  | OCCUPIED | MH14VN2222 |
++---------+------+------+----------+------------+
+2 record(s).
+Available: 2 | Occupied: 2 | Reserved: 0 | Out of service: 0
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 5
+(Type :q at any prompt to cancel.)
+Date (yyyy-mm-dd) [2026-12-05]: 
+
+========================================================================
+                       DAILY REVENUE - 2026-12-05
+========================================================================
++------------+--------+----------+------------+
+| Date       | Method | Payments | Amount     |
++------------+--------+----------+------------+
+| 2026-12-05 | CARD   | 1        | Rs. 420.00 |
+| 2026-12-05 | CASH   | 1        | Rs. 120.00 |
+| 2026-12-05 | UPI    | 1        | Rs. 20.00  |
++------------+--------+----------+------------+
+3 record(s).
+  TOTAL REVENUE     : Rs. 560.00
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 6
+(Type :q at any prompt to cancel.)
+Month (yyyy-mm) [2026-12]: 
+
+========================================================================
+                       MONTHLY REVENUE - 2026-12
+========================================================================
++------------+--------+----------+------------+
+| Date       | Method | Payments | Amount     |
++------------+--------+----------+------------+
+| 2026-12-05 | CARD   | 1        | Rs. 420.00 |
+| 2026-12-05 | CASH   | 1        | Rs. 120.00 |
+| 2026-12-05 | UPI    | 1        | Rs. 20.00  |
++------------+--------+----------+------------+
+3 record(s).
+  TOTAL REVENUE     : Rs. 560.00
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 7
+(Type :q at any prompt to cancel.)
+Registration number: MH12AB1234
+Parking history of MH12AB1234 (CAR):
++--------------------+------------+------+---------------------+---------------------+----------+------------+--------+
+| Ticket ID          | Reg. No    | Slot | Entry               | Exit                | Duration | Fee        | Status |
++--------------------+------------+------+---------------------+---------------------+----------+------------+--------+
+| TKT-20261205-00001 | MH12AB1234 | C01  | 2026-12-05 13:19:49 | 2026-12-05 15:34:49 | 2h 15m   | Rs. 120.00 | EXITED |
+| TKT-20261205-00004 | MH12AB1234 | C02  | 2026-12-05 15:34:49 | -                   | -        | -          | PARKED |
++--------------------+------------+------+---------------------+---------------------+----------+------------+--------+
+2 record(s).
+
+========================================================================
+                                REPORTS
+========================================================================
+  1. Daily Parking Records
+  2. Currently Parked Vehicles
+  3. Available Parking Slots
+  4. Occupied Parking Slots
+  5. Daily Revenue
+  6. Monthly Revenue
+  7. Vehicle Parking History
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 2
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Register Vehicle
+  2. Search by Registration Number
+  3. Display Registered Vehicles
+  4. Vehicle Parking History
+  5. Update Vehicle Details
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 3
++------------+------+----------+------------+---------------------+-----------+
+| Reg. No    | Type | Owner    | Phone      | Registered At       | Parked In |
++------------+------+----------+------------+---------------------+-----------+
+| MH12AB1234 | CAR  | Asha Rao | 9876543210 | 2026-12-05 15:34:49 | C02       |
+| MH14CD5678 | BIKE | -        | -          | 2026-12-05 15:34:49 | -         |
+| MH14VN2222 | VAN  | -        | -          | 2026-12-05 15:34:49 | V01       |
++------------+------+----------+------------+---------------------+-----------+
+3 record(s).
+
+========================================================================
+                           VEHICLE MANAGEMENT
+========================================================================
+  1. Register Vehicle
+  2. Search by Registration Number
+  3. Display Registered Vehicles
+  4. Vehicle Parking History
+  5. Update Vehicle Details
+  0. Back
+------------------------------------------------------------------------
+Enter choice: 0
+
+========================================================================
+                 DIGITAL PARKING LOT MANAGEMENT SYSTEM
+========================================================================
+  1. Parking Slot Management
+  2. Vehicle Management
+  3. Vehicle Entry
+  4. Vehicle Exit
+  5. Parking Fees and Payments
+  6. Parking Reservations
+  7. Reports
+  0. Exit
+------------------------------------------------------------------------
+Enter choice: 0
+Thank you. Goodbye!

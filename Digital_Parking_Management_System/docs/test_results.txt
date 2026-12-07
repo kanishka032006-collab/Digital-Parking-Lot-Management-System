@@ -1,0 +1,92 @@
+Test run on Linux, JDK 21, with a test-only SQLite JDBC driver (not Xerial, not Windows).
+
+PASS  default rates created once
+PASS  add and display slots
+PASS  unique slot IDs
+PASS  duplicate slot code
+PASS  invalid category
+PASS  update slot
+PASS  delete unused slot
+PASS  unknown slot ID
+PASS  registration number is normalised
+PASS  duplicate registration
+PASS  invalid registration number
+PASS  invalid phone
+PASS  search by part of the number
+PASS  entry assigns first free car slot
+PASS  ticket ID generated
+PASS  entry time recorded
+PASS  slot shows OCCUPIED
+PASS  same vehicle cannot enter twice
+PASS  second car gets another slot and unique ticket
+PASS  unknown vehicle is registered on entry
+PASS  no car slot left
+PASS  refused entry saves nothing
+PASS  cannot delete occupied slot
+PASS  cannot take occupied slot out of service
+PASS  cannot change type of parked vehicle
+PASS  currently parked report
+PASS  free within grace period
+PASS  after grace: one full hour
+PASS  exactly one hour
+PASS  61 minutes is two hours
+PASS  overnight charge added
+PASS  lost ticket charge added
+PASS  exit before entry (no negative fee)
+PASS  negative rate
+PASS  rate updated
+PASS  search by registration number
+PASS  search by ticket ID in lower case
+PASS  invalid ticket ID
+PASS  exit of a vehicle that is not parked
+PASS  receipt before exit
+PASS  payment method required
+PASS  UPI needs a reference
+PASS  exit time in the future
+PASS  failed checkout leaves vehicle parked
+PASS  duration calculated
+PASS  charged at the entry rate: 3 h x 40
+PASS  exit time recorded
+PASS  slot released
+PASS  receipt can be reprinted
+PASS  duplicate checkout
+PASS  database blocks double payment
+PASS  reused transaction reference
+PASS  bike rate differs
+PASS  free exit needs no payment
+PASS  payment history
+PASS  vehicle history
+PASS  daily records
+PASS  daily revenue
+PASS  other day has no revenue
+PASS  monthly revenue
+PASS  reserve a slot
+PASS  reserved slot not offered
+PASS  conflicting slot reservation
+PASS  same vehicle, overlapping time
+PASS  wrong slot type
+PASS  reservation in the past
+PASS  end before start
+PASS  unregistered vehicle
+PASS  cannot delete reserved slot
+PASS  back-to-back reservation allowed
+PASS  cancel twice
+PASS  cancel unknown reservation
+PASS  slot shows RESERVED before the booking
+PASS  walk-in is not given the reserved slot
+PASS  walk-in refused when only a reserved slot is left
+PASS  booking holder gets the reserved slot
+PASS  used reservation cannot be cancelled
+PASS  holder is moved if the reserved slot is occupied
+PASS  expired reservation cannot be cancelled
+PASS  slot free again after expiry
+PASS  delete slot with history hides it
+PASS  its records are kept
+PASS  no van slot after deletion
+PASS  database blocks two vehicles in one slot
+PASS  database blocks negative fee
+PASS  foreign keys are enforced
+PASS  failed transaction is rolled back
+PASS  simultaneous entries never share a slot
+
+Passed: 88   Failed: 0
